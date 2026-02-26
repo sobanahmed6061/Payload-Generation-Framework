@@ -1,0 +1,8 @@
+127.0.0.1 ; whoami
+127.0.0.1 && whoami
+invalid_host || whoami
+127.0.0.1 | whoami
+127.0.0.1 `whoami`
+127.0.0.1 $(whoami)
+127.0.0.1%0Awhoami
+127.0.0.1;${IFS}whoami
